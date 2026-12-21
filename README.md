@@ -1,6 +1,6 @@
 # Scene-Anchored Diffusion Residuals for Underwater Image Enhancement
 
-The full SDR-UIE model will be released after publication. The training and inference scripts require the model. The evaluation code can be used independently.
+Our paper has been submitted for peer review, and once it is officially published, we will release the complete code for the SDR-UIE model.
 
 ## Recommended Environment
 
@@ -54,5 +54,3 @@ Full-reference results of SDR-UIE on paired underwater image enhancement dataset
 | LSUI400 | 29.07 | 0.926 | 0.090 | 21.40 |
 | UIEB90 | 23.59 | 0.909 | 0.103 | 28.16 |
 | UFO120 | 28.71 | 0.875 | 0.119 | 38.33 |
-
-PSNR and SSIM are computed on all three RGB channels at 256 × 256 resolution. The LSUI model was also evaluated on EUVP515 and UFO120.
